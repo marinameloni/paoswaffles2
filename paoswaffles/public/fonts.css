@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "Kawaii Mona";
+  src: url("./fonts/KawaiiRT-Mona.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "FC Rainbow";
+  src: url("./fonts/FC Rainbow Regular [Non-commercial use].ttf")
+    format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
